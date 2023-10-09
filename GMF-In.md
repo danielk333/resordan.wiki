@@ -2,7 +2,7 @@
 
 Input to [[GMF Analysis]] 
 
-* Format: folder with DRF files.
+* Data: folder with DRF files.
 * Meta-data
   * Instrument
     * Static: Lat, Lon, Height
