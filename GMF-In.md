@@ -2,8 +2,7 @@
 
 Input to [[GMF Analysis]] 
 
-* File format: DRF
-* Data: folder with DRF files. Each file about 12 seconds of data
+* Format: folder with DRF files.
 * Meta-data
   * Instrument
     * Static: Lat, Lon, Height
