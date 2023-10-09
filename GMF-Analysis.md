@@ -7,10 +7,14 @@ GMF analysis processes a time series of radar measurements and outputs peaks in 
 **Parameters**
 
 * file: [[GMF Analysis Input]]
-* range - restriction on time range implicit in input DRF data
+* range - time range - restriction on range implicit in input file
 * tx - transmit channel : default "uhf"
 * rx - receive channel : default "uhf"
  
+**Options**
+
+* radar-experiment
+* signal-processing
 
 **Output** 
 
