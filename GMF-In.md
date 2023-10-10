@@ -1,5 +1,8 @@
 # Gmf Analysis Input
 
+Potentially created from different sources
+ * [[EISCAT raw data]]
+
 Input to [[GMF Analysis]] 
 
 * Data: folder with DRF files.
