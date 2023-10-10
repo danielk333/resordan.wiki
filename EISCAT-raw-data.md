@@ -58,7 +58,7 @@ If a mode and its processing has been correctly understood, it should be possibl
 
 ## Example: `tau2_pl`
 
-This is a fairly simple alternating code experiment. The interesting bits (for our purposes) of the `d_data` vector are these:
+This is a fairly simple alternating code experiment, documented [here](https://eiscat.se/scientist/user-documentation/experiments-at-eiscat/tau2_pl-code/#tau2_pl.elan). The interesting bits (for our purposes) of the `d_data` vector are these:
 ```
 # For UHF Tromso
 # 0-363	364 points zero lag from channel board 1  F13 (signal)
@@ -72,7 +72,7 @@ This is a fairly simple alternating code experiment. The interesting bits (for o
 # Ion line height coverage: lowest partial decode range gate 50 km, lowest fully decoded
 # range gate 129 km, highest decoded range gate at 702 km
 ```
-There is also some plasma line data, making a total of 34000 points in the `d_data` vector.
+There is also some plasma line data, making a total of 34000 points in the `d_data` vector.  Some of the other files displayed on that page provide information on e.g. nco setting (actual frequencies used), the filters and decimation rates of the digital receiver, etc.
 
 
 
