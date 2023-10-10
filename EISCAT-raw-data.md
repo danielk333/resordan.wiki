@@ -39,5 +39,41 @@ Extracting from the documentation, the following fields of the parameter block a
 | 40  | `d_parbl` version number |
 | 41  | antenna / data source ID |
 
+## Integrated data `d_data`
+
+Integrated data are stored in 2x32-bit complex floating-point format, re/im pairs.  It contains all values correlated and integrated in the real-time processing as a long vector.  Depending on the mode this will be a combination of the following types of data in any quantity and in any order:
+ * Power profiles: value _n_ is the sum of absolute square of sample _n_ over all pulses in the period.
+ * Lag profile matrices (alternating codes): A sequence of lag profiles of lengths `N`, `N-1`, ... `N-L+1`, where `N` is the number of samples used, and `L` is the number of lags computed. Point `n` in lag profile `j` is the sum across all pulses of the products `z[n] z'[n+j]`, where the prime denotes the complex conjugate.  Decoding is performed as part of the integration process.
+ * Lag profile matrices (long pulse modes): As above, but the lengths of the profiles are `N`, `N+1`, ..., `N+L-1`.
+ * Other types.
+The parameter block does not contain enough information to deduce the composition of the `d_data` vector, the documentation of the mode and version must be inspected to extract this information.  The available documentation can vary from mode to mode.
+
+## Raw data `d_raw`
+
+If present, it contains the samples as they emerged from the digital receiver, in 2x16-bit signed integer format. These have been digitally mixed to baseband and decimated to the predetermined sampling rate.  Data from different parts of the mode and different receiver channels are concatenated to one long vector of samples. As for the `d_data` vector, mode documentation must be consulted to parse this vector into its components.
+
+### sanity check
+
+If a mode and its processing has been correctly understood, it should be possible to recreate the `d_data` vector (to within round-off errors) from the `d_raw` samples.
+
+## Example: `tau2_pl`
+
+This is a fairly simple alternating code experiment. The interesting bits (for our purposes) of the `d_data` vector are these:
+```
+# For UHF Tromso
+# 0-363	364 points zero lag from channel board 1  F13 (signal)
+# 364-727 364 points zero lag from channel board 1  F14 (signal)
+# 334-17103 29 lags with fractionality of 3 vector length 364 channel board 1 (signal)
+# 17104-17118 15 points calibration zero lag channel board 1 (signal)
+# 17119-17133 15 points background zero lag channel board 1 (signal)
+####
+# 17134-17497 364 points zero lag background (gain) channel board 2 (gain channel)
+# 17498-17512 15 points calibration zero lag channel board 2 (gain channel) 
+# Ion line height coverage: lowest partial decode range gate 50 km, lowest fully decoded
+# range gate 129 km, highest decoded range gate at 702 km
+```
+There is also some plasma line data, making a total of 34000 points in the `d_data` vector.
+
+
 
 
