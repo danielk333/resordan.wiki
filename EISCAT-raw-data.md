@@ -1,5 +1,5 @@
 
-# EISCAT raw data formats
+## EISCAT data formats
 
 [Description of format](https://eiscat.se/scientist/user-documentation/parameter-block-layout/) from [EISCAT](https://eiscat.se/).
 
