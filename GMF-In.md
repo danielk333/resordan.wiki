@@ -1,7 +1,7 @@
 
-The GMFIn product is used as input to [[GMF Analysis]].
+The GMF-In product is used as input to [[GMF Analysis]].
 
-GMFIn may potentially created from different sources.
+GMF-In may potentially created from different sources.
  * Convert from [[EISCAT raw data]] using [[eiscat2drf]] tool
 
 ## Data Format
