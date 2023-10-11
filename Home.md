@@ -16,6 +16,9 @@
 
 ## Functions
 
+* [[eiscat2drf]]
+* [[analyzegmf]]
+
 ## Repositories
 
 * [resordan](https://github.com/danielk333/resordan)
