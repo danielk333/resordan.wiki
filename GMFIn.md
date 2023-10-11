@@ -1,4 +1,5 @@
-# Gmf Analysis Input
+
+This product is used as input to [[GFM Analyis]] 
 
 Potentially created from different sources
  * [[EISCAT raw data]]
