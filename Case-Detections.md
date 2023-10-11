@@ -1,5 +1,3 @@
-# Case Detections
-
 ## Description
 
 The user has one day of raw data from Eiscat and wants to analyse it and retrieve a list of detections corresponding to objects passing through the radar beam that day.
