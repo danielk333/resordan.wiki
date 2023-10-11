@@ -5,7 +5,7 @@
 
 ## Cases
 
-* [[Case-Detections]]
+* [Detections](Case-Detections)
 
 
 ## Products
