@@ -5,12 +5,14 @@
 
 ## Use Cases
 
-1. [[UseCase:Detections]]
+* [[Case-Detections]]
 
 
 ## Products
 
 * [[EISCAT-raw-data]]
+* [[GMF-In]]
+* [[GMF-Out]]
 
 ## Functions
 
