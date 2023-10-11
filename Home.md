@@ -7,5 +7,8 @@
 
 1. [[UseCase:Detections]]
 
-The user has one day of raw data from Eiscat and wants to analyse it and retrieve a list of object detections. 
+
+## Products
+
+## Functions
 
