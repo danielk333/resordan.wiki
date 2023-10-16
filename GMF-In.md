@@ -15,8 +15,26 @@ The Digital RF project encompasses a standardized HDF5 format for reading and wr
 ## Meta-data
   * Instrument
     * Static: Lat, Lon, Height
-    * Identifier for antenna description (how to extract actual antennas)
+    * Identifier for antenna description (how to extract actual antennas?; can there be multiple antennas?)
+
   * Mode
+    * Name
+    * Version
+
+  * Channel specific information
     * Carrier Frequency
-    * Sampling Rate
+    * Sampling Interval _or_ Sampling Frequency
+    * Bandwidth of signal
+    * Filter type(?)
+
+  * Acquisition
+    * Absolute time of first sample
+
+  * Pointing pattern
+    * Static: azimuth and elevation
+    * Multi-pointing: Sequence of
+      * azimuth, elevation, dwell time, slew time
+    * Tracking (Open for improvement!): sequence of instantaneous pointings, connected by constant slew rate 
+      * azimuth, elevation, time
+
 
