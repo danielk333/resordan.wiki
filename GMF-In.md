@@ -11,6 +11,28 @@ GMF-In is a folder with DRF (Digital_RF) files. If converted from [[EISCAT raw d
 Digital_RF is defined by the Python module [digital-rf - PyPI](https://pypi.org/project/digital-rf/).
 The Digital RF project encompasses a standardized HDF5 format for reading and writing of radio frequency data and the software for doing so. The format is designed to be self-documenting for data archive and to allow rapid random access for data processing.
 
+### The `drf.DigitalRFWriter()` call point
+
+In the legacy `eiscat2drf.py` script, we find this calling point used as follows (comments from that code):
+```
+    rf_writer = drf.DigitalRFWriter(
+        write_dirpath,  # directory
+        np.complex64,  # dtype
+        3600,  # subdir cadence secs
+        1000,  # file candence millisecs
+        t0,  # start global index
+        1000000,  # sample rate numerator
+        1,  # sample rate denominator
+        uuid_str="uhf",
+        compression_level=0,
+        checksum=False,
+        is_complex=True,
+        num_subchannels=1,
+        is_continuous=True,
+        marching_periods=True,
+    )
+```
+
 
 ## Meta-data
   * Instrument
