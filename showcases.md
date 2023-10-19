@@ -1,0 +1,16 @@
+# Showcases
+
+Showcases are the informal cousins of use cases.
+
+## List of showcases
+
+* [name here](link) Given a raw data set, create tracklets for all catalogued objects that can be found in the data set.
+
+## Tasks that comprise showcases
+
+* [Detections](Case-Detections): The user has raw data, and wants to identify (tentative) detections from those
+* [Clustering](Case-Clustering): From a set of tentative detections, find those that belong together, and form tracklets
+* [Correlations](Case-Correlations): Correlated (known objects) or uncorrelated (newly discovered objects) tracklets
+* [IOD](asdf) Orbits for newly discovered objects
+* [OD](asdf) Orbit updates for rediscovered objects
+* [init](adsf) Initialize or update local catalogue from new download of the space track catalogue.
