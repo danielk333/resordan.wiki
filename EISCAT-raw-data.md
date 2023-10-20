@@ -13,6 +13,53 @@ Data is recorded in Matlab (v.4) files, one file per integration period (mode de
  * `d_data` [array of 2x32-bit complex floating-point values] integrated data from the current integration period, and optionally
  * `d_raw` [array of 2x16-bit complex integer values] the raw (baseband, decimated) samples.
 
+When getting data from the archive, the matlab files will be compressed with `bzip2`.  They can be read in Python without prior decompression by using the `bz2` standard module, and `loadmat` from `scipy.io`:
+
+```python
+In [34]: mat = loadmat(bz2.open('/data/beampark/leo_bpark_2.1u_NO@uhf/20220405_11/08164787.mat.bz2', 'rb'))
+
+In [35]: mat
+Out[35]: 
+{'d_parbl': array([[ 2.02200000e+03,  4.00000000e+00,  5.00000000e+00,
+          1.10000000e+01,  5.90000000e+01,  4.72030310e+01,
+          1.28000000e+01,  1.68447447e+06,  7.49900000e+01,
+          4.49990000e+02,  1.64915999e+09,  3.24000000e+02,
+         -1.00000000e+00, -1.00000000e+00, -1.00000000e+00,
+         -1.00000000e+00, -1.00000000e+00, -1.00000000e+00,
+         -1.00000000e+00, -1.00000000e+00,  1.77800000e+02,
+          1.00000000e+00, -1.00000000e+00, -1.00000000e+00,
+         -1.00000000e+00, -1.00000000e+00, -1.00000000e+00,
+         -1.00000000e+00, -1.00000000e+00, -1.00000000e+00,
+          0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+          0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+          0.00000000e+00,  0.00000000e+00, -1.00000000e+00,
+          2.20000000e+00,  4.00000000e+00, -1.00000000e+00,
+          1.64915585e+09,  0.00000000e+00,  0.00000000e+00,
+          0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+          0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+          0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+          9.27200000e+02,  0.00000000e+00,  2.10000000e+00,
+          0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+          0.00000000e+00,  0.00000000e+00,  7.31200000e+01,
+          6.40000000e+02,  9.73670000e+02,  9.69000000e+00,
+          0.00000000e+00]]),
+ 'd_data': array([[2314783.+0.j],
+        [2360103.+0.j],
+        [2508924.+0.j],
+        ...,
+        [9729280.+0.j],
+        [1993920.+0.j],
+        [9581440.+0.j]], dtype=complex64),
+ 'd_raw': array([[   2. -50.j],
+        [  64. +16.j],
+        [ -70. -10.j],
+        ...,
+        [ -45.-147.j],
+        [  58. +39.j],
+        [-106. -84.j]]),
+ 'd_ExpInfo': array(['kst0 leo_bpark_2.1u_NO'], dtype='<U22')}
+```
+
 ## Metadata `d_parbl`
 
 (Historical note: The name of the variable comes from the "parameter block" which preceeded data on the 1/2-inch tapes that were used by EISCAT in its first decades.)
