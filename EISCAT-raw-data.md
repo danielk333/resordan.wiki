@@ -62,7 +62,7 @@ Out[35]:
 
 ## Metadata `d_parbl`
 
-(Historical note: The name of the variable comes from the "parameter block" which preceeded data on the 1/2-inch tapes that were used by EISCAT in its first decades.)
+(Historical note: The name of the variable comes from the "parameter block" which preceded data on the 1/2-inch tapes that were used by EISCAT in its first decades.)
 
 Extracting from the documentation, the following fields of the parameter block are likely to be of use:
 
@@ -85,6 +85,17 @@ Extracting from the documentation, the following fields of the parameter block a
 | 31-39 | rx frequency [MHz], channels  1 to 8 |
 | 40  | `d_parbl` version number |
 | 41  | antenna / data source ID |
+
+Parameter block entries 43-62 are 'user parameters'.
+In the `leo` beampark experiment, these are used, and the following explanation is given:
+
+      The following "user parameters" (upar) in d_parbl(43-62) have special meaning in the leo experiment.
+           ** upar(1) contains a pricise radar controller start time in unix time format (fractional seconds since 1 Jan 1970)
+              This, together with the integration time 12.8 sec, is useful in computing microsec-precise dump start time.
+           ** upar(13) contains RF frequency in MHz, eg. 929.6
+           ** upar(14) is a flag, if set, the RFON time is shifting as explained in 2)
+           ** upar(15) contains experiment version number, e.g. 2.1
+
 
 ## Integrated data `d_data`
 
