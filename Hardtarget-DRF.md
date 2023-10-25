@@ -58,6 +58,30 @@ The `drf.DigitalRFWriter()` call point is used as follows:
 
 As Digital_RF does not allow arbitrary meta information, Hardtarget DRF additionally specifies one extra file _metadata.ini_, to be store at the top level.
 
+```
+drf
+├── metadata.ini
+└── uhf
+    ├── 2021-04-12T11-00-00
+    │   ├── rf@1618228761.000.h5
+    │   ├── rf@1618228762.000.h5
+    │   ├── rf@1618228763.000.h5
+    │   ├── rf@1618228764.000.h5
+    │   ├── rf@1618228765.000.h5
+    │   ├── rf@1618228766.000.h5
+    │   ├── rf@1618228767.000.h5
+    │   ├── rf@1618228768.000.h5
+    │   ├── rf@1618228769.000.h5
+    │   ├── rf@1618228770.000.h5
+    │   ├── rf@1618228771.000.h5
+    │   ├── rf@1618228772.000.h5
+    │   ├── rf@1618228773.000.h5
+    │   └── rf@1618228774.000.h5
+    └── drf_properties.h5
+
+```
+
+
 
   * Instrument
     * Static: Lat, Lon, Height
