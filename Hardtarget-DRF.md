@@ -1,14 +1,38 @@
 
-The GMF-In product is used as input to [[GMF Analysis]].
+Hardtarget DRF is used as input to [[GMF Analysis]].
 
-GMF-In may potentially created from different sources.
- * Convert from [[EISCAT raw data]] using [[eiscat2drf]] tool
+The Hardtarget DRF is an instance of the Digital_RF format, with one additional metadata file _metadata.ini_ at the top-level folder.
+ 
 
-## Data Format
 
-GMF-In is a folder with DRF (Digital_RF) files. If converted from [[EISCAT raw data]], each DRF file includes raw data and meta data from one matlab file within the EISCAT data folder.
+## Digital_RF Data Format
 
-Digital_RF is defined by the Python module [digital-rf - PyPI](https://pypi.org/project/digital-rf/).
+Digital_RF format is defined by the Python module [digital-rf - PyPI](https://pypi.org/project/digital-rf/).
+
+The format describes a folder structure a as follows:
+
+```
+drf
+└── uhf
+    ├── 2021-04-12T11-00-00
+    │   ├── rf@1618228761.000.h5
+    │   ├── rf@1618228762.000.h5
+    │   ├── rf@1618228763.000.h5
+    │   ├── rf@1618228764.000.h5
+    │   ├── rf@1618228765.000.h5
+    │   ├── rf@1618228766.000.h5
+    │   ├── rf@1618228767.000.h5
+    │   ├── rf@1618228768.000.h5
+    │   ├── rf@1618228769.000.h5
+    │   ├── rf@1618228770.000.h5
+    │   ├── rf@1618228771.000.h5
+    │   ├── rf@1618228772.000.h5
+    │   ├── rf@1618228773.000.h5
+    │   └── rf@1618228774.000.h5
+    └── drf_properties.h5
+
+```
+
 The Digital RF project encompasses a standardized HDF5 format for reading and writing of radio frequency data and the software for doing so. The format is designed to be self-documenting for data archive and to allow rapid random access for data processing.
 
 ### The `drf.DigitalRFWriter()` call point
