@@ -7,9 +7,9 @@ The Hardtarget DRF is an instance of the Digital_RF format, with one additional 
 
 ## Digital_RF Data Format
 
-Digital_RF format is defined by the Python module [digital-rf - PyPI](https://pypi.org/project/digital-rf/).
+Digital_RF format is defined by the Python module [digital-rf - PyPI](https://pypi.org/project/digital-rf/). The Digital RF project encompasses a standardized HDF5 format for reading and writing of radio frequency data and the software for doing so. The format is designed to be self-documenting for data archive and to allow rapid random access for data processing.
 
-The format describes a folder structure a as follows:
+The format describes a folder structure as the following.
 
 ```
 drf
@@ -33,11 +33,7 @@ drf
 
 ```
 
-The Digital RF project encompasses a standardized HDF5 format for reading and writing of radio frequency data and the software for doing so. The format is designed to be self-documenting for data archive and to allow rapid random access for data processing.
-
-### The `drf.DigitalRFWriter()` call point
-
-In the legacy `eiscat2drf.py` script, we find this calling point used as follows (comments from that code):
+The `drf.DigitalRFWriter()` call point is used as follows:
 ```
     rf_writer = drf.DigitalRFWriter(
         write_dirpath,  # directory
@@ -59,6 +55,10 @@ In the legacy `eiscat2drf.py` script, we find this calling point used as follows
 
 
 ## Meta-data
+
+As Digital_RF does not allow arbitrary meta information, Hardtarget DRF additionally specifies one extra file _metadata.ini_, to be store at the top level.
+
+
   * Instrument
     * Static: Lat, Lon, Height
     * Identifier for antenna description (how to extract actual antennas?; can there be multiple antennas?)
