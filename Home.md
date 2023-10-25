@@ -13,7 +13,7 @@ Find the showcases in a [separate wiki page](showcases).
 ## Products
 
 * [[EISCAT-raw-data]]
-* [[GMF-In]]
+* [[Hardtarget-DRF]]
 * [[GMF-Out]]
 
 ## Functions
