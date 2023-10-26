@@ -84,22 +84,29 @@ drf
 Metadata file
 
 ```
+[Experiment]
+name = leo_bpark
+version = 2.1u
+sample_rate = 1000000
+ipp = 2000                # microseconds
+file_secs = 12.8
+pulse_length = 202
+doppler_sign = -1.0
+round_trip_range = false
 
-[radar-experiment]
-sample_rate=1000000
-ipp=2000
-tx_pulse_length=202
-doppler_sign=-1.0
-radar_frequency=500e6
-round_trip_range=false
+[Experiment.tx]
+channel = uhf
+bounds_start = 1618228761000000
+bounds_end = 1618228773999999
+start = 2021-04-12 11:59:21
+end = 2021-04-12 11:59:33.999999
 
-rx_channel="uhf"
-tx_channel="uhf"
-tx-start [us]
-tx-end [us]
-rx-start [us]
-rx-end [us]
-frequency 1000000.0
+[Experiment.rx]
+channel = uhf
+bounds_start = 1618228761000000
+bounds_end = 1618228773999999
+start = 2021-04-12 11:59:21
+end = 2021-04-12 11:59:33.999999
 ```
 
 
