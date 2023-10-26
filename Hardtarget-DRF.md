@@ -81,6 +81,26 @@ drf
 
 ```
 
+Metadata file
+
+```
+
+[radar-experiment]
+sample_rate=1000000
+ipp=2000
+tx_pulse_length=202
+doppler_sign=-1.0
+radar_frequency=500e6
+round_trip_range=false
+
+rx_channel="uhf"
+tx_channel="uhf"
+tx-start [us]
+tx-end [us]
+rx-start [us]
+rx-end [us]
+frequency 1000000.0
+```
 
 
   * Instrument
