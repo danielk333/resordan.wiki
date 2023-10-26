@@ -88,25 +88,20 @@ Metadata file
 name = leo_bpark
 version = 2.1u
 sample_rate = 1000000
-ipp = 2000                # microseconds
+ipp = 20000
 file_secs = 12.8
-pulse_length = 202
+pulse_length = 1920.0
 doppler_sign = -1.0
 round_trip_range = false
-
-[Experiment.tx]
-channel = uhf
-bounds_start = 1618228761000000
-bounds_end = 1618228773999999
-start = 2021-04-12 11:59:21
-end = 2021-04-12 11:59:33.999999
-
-[Experiment.rx]
-channel = uhf
-bounds_start = 1618228761000000
-bounds_end = 1618228773999999
-start = 2021-04-12 11:59:21
-end = 2021-04-12 11:59:33.999999
+rx_channel = uhf
+rx_start = 2.0
+rx_end = 19997.0
+tx_channel = uhf
+tx_start = 82.0
+tx_end = 2002.0
+cal_on = 19900.0
+cal_off = 19997.0
+frequency = 929.6
 ```
 
 
