@@ -90,7 +90,7 @@ version = 2.1u
 sample_rate = 1000000
 ipp = 20000
 file_secs = 12.8
-pulse_length = 1920.0
+tx_pulse_length = 1920.0
 doppler_sign = -1.0
 round_trip_range = false
 rx_channel = uhf
@@ -101,7 +101,7 @@ tx_start = 82.0
 tx_end = 2002.0
 cal_on = 19900.0
 cal_off = 19997.0
-frequency = 929.6
+radar-frequency = 929.6
 ```
 
 
