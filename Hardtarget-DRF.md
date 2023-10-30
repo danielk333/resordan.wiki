@@ -101,7 +101,7 @@ tx_start = 82.0
 tx_end = 2002.0
 cal_on = 19900.0
 cal_off = 19997.0
-radar-frequency = 929.6
+radar_frequency = 929.6
 ```
 
 
