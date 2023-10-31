@@ -19,6 +19,7 @@
 
 ## GMF processing
 
+- [ ] Document Config file with GMF processing parameters.
 - [ ] Verify GMF processing, incorporate as unit test
 - [ ] Validate against Jussi's real time processing
 - [ ] Profile implementations
