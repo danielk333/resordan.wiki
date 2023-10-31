@@ -14,7 +14,7 @@
 - [ ] Limit (start, stop, duration) DRF conversion - TG (drf-utils)
 - [ ] Inspection! How to inspect DRF output
 - [ ] Clean up DRF output plotting and add CLI -- DK
-- [ ] `drfinfo` to process sidecar file as well -- IA
+- [x] `drfinfo` to process sidecar file as well -- IA
 - [ ] max interval intensity plot
 
 ## GMF processing
