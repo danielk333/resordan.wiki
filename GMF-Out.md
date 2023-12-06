@@ -13,7 +13,7 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 └── gmf-1618228774000000.h5
 ```
 
-## Data design
+## H5 Data Design
 ```
 dimensions:
 	accelerations = 500 ;
@@ -129,22 +129,3 @@ group: vector_params {
   } // group vector_params
 }
 ```
-
-## Metadata
-Should perhaps include a sidecar metadata file with metadata from experiment and processing. 
-
-## Data
-
-GMF-Out is the result from [[GMF Analysis]].
-
-GMF-Out is a HDF5 file with the following numpy arrays.
-
-  * gmf_max
-  * gmf_dc
-  * r
-  * a
-  * v
-  * tx_pwr
-  * i0
-
-
