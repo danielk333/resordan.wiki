@@ -21,6 +21,10 @@ Find the showcases in a [separate wiki page](showcases).
 * [[eiscat2drf]]
 * [[analyzegmf]]
 
+## For developers
+
+There are lots of tips and tricks in the [[For developers]] pages.
+
 ## Repositories
 
 * [resordan](https://github.com/danielk333/resordan)
