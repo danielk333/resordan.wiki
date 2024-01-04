@@ -16,12 +16,11 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 ## H5 Data Design
 ```
 dimensions:
-	accelerations = 500 ;
+	accelerations = 135 ;
 	integration_index = 100 ;
-	mock_dim_1 = 135 ;
-	mock_dim_2 = 9600 ;
 	range_rates = 600 ;
 	ranges = 500 ;
+	rx_window_index = 9600 ;
 	sample_numbers = 100000 ;
 variables:
 	double accelerations(accelerations) ;
@@ -30,16 +29,14 @@ variables:
 	int64 epoch_unix ;
 	int64 integration_index(integration_index) ;
 		string integration_index:long_name = "Integration index within this file relative the epoch" ;
-	int64 mock_dim_1(mock_dim_1) ;
-		string mock_dim_1:long_name = "Mock Dimension 1" ;
-	int64 mock_dim_2(mock_dim_2) ;
-		string mock_dim_2:long_name = "Mock Dimension 2" ;
 	double range_rates(range_rates) ;
 		string range_rates:long_name = "Matched filter range rates" ;
 		string range_rates:units = "m/s" ;
 	double ranges(ranges) ;
 		string ranges:long_name = "Matched filter ranges" ;
 		string ranges:units = "m" ;
+	int64 rx_window_index(rx_window_index) ;
+		string rx_window_index:long_name = "RX window index index" ;
 	int64 sample_numbers(sample_numbers) ;
 		string sample_numbers:long_name = "Sample numbers." ;
 
@@ -72,8 +69,8 @@ group: gmf {
   		string acceleration_peak:DIMENSION_LABELS = "t" ;
   		string acceleration_peak:long_name = "Acceleration at peak GMF" ;
   	float gmf(integration_index, ranges) ;
-  		string gmf:DIMENSION_LABELS = "t", "r" ;
   		string gmf:long_name = "Generalized Matched Filter output values" ;
+  		string gmf:DIMENSION_LABELS = "t", "r" ;
   	float gmf_peak(integration_index) ;
   		string gmf_peak:DIMENSION_LABELS = "t" ;
   		string gmf_peak:long_name = "Peak GMF" ;
@@ -123,9 +120,10 @@ group: vector_params {
   	int rgs(ranges) ;
   		string rgs:DIMENSION_LABELS = "r" ;
   		string rgs:long_name = "Missing" ;
-  	int rx_window_indices(mock_dim_2) ;
-  		string rx_window_indices:DIMENSION_LABELS = "md2" ;
+  	int rx_window_indices(rx_window_index) ;
+  		string rx_window_indices:DIMENSION_LABELS = "rx_idx" ;
   		string rx_window_indices:long_name = "Missing" ;
   } // group vector_params
 }
+
 ```
