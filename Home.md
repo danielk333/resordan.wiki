@@ -11,7 +11,7 @@ Find the showcases in a [separate wiki page](showcases).
 
 
 ## Config Files
-* [[Experiment-parameters]]
+* [[Radar-experiment-parameters]]
 * [[GMF-processing-parameters]]
 
 ## Data Products
