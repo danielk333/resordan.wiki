@@ -59,7 +59,7 @@ The `drf.DigitalRFWriter()` call point is used as follows:
 
 As Digital_RF does not allow arbitrary meta information, Hardtarget DRF additionally specifies one extra file _metadata.ini_, to be store at the top level.
 
-See [[Experiment-parameters]].
+See [[Radar-experiment-parameters]].
 
 ```
 drf
