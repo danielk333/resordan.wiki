@@ -10,7 +10,11 @@ Typical ways of using the software will be displayed through _showcases_.  While
 Find the showcases in a [separate wiki page](showcases).
 
 
-## Products
+## Config Files
+* [[Experiment-parameters]]
+* [[GMF-processing-parameters]]
+
+## Data Products
 
 * [[EISCAT-raw-data]]
 * [[Hardtarget-DRF]]
