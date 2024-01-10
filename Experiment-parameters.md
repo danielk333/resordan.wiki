@@ -1,4 +1,6 @@
-Example config file "metadata.ini"
+## Example 
+
+config file type "metadata.ini"
 
 ```
 [Experiment]
@@ -21,4 +23,56 @@ cal_off = 19997.0
 radar_frequency = 929.6
 ```
 
+## Field Descriptions
+
+#### name (string)
+> Experiment identifier
+
+#### version (string)
+> Experiment version number
+
+#### sample_rate (int)
+> Number of samples per second
+
+#### ipp (int)
+> Inter-pulse period length counted in samples
+
+#### file_secs (float)
+> Seconds worth of data in each file?
+
+#### tx_pulse_length (float)
+> Transmit-pulse length in samples
+
+#### doppler_sign (float)
+> Doppler shift convention [1.0|-1.0]. (Positive means towards the radar?)
+
+#### round_trip_range (boolean)
+> Monostatic (false) or bi-static (true)
+
+#### tx_channel (string)
+> Name of channel with sampled transmit waveform, e.g. ("uhf")
+
+#### tx_start (float)
+> Index of first transmit pulse in samples
+
+#### tx_end (float)
+> Index of last transmit pulse in samples (or first "empty sample after end?")
+
+#### rx_channel (string)
+> Name of channel with sampled echos, e.g. ("uhf")
+
+#### rx_start (float)
+> Index of first receive pulse in samples
+
+#### rx_end (float)
+> Index of last receive pulse in samples (or first "empty sample after end?")
+
+#### cal_on (float)
+> ?
+
+#### cal_off (float)
+> ?
+
+#### radar_frequency (float)
+> Exact frequency of radar (unit?)
 
