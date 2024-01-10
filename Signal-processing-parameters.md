@@ -25,14 +25,13 @@ File type "config.ini".
 ```
 ## Field Descriptions
 
-#### doppler_sign=-1.0
+#### doppler_sign (float)
 > WARNING - this is also in experiment parameters
 
-#### round_trip_range=True
+#### round_trip_range (boolean)
 > WARNING - this is also in experiment parameters
 > use round-trip range convention. if false, use total range and range-rate
 
-round_trip_range=false
 #### n_ipp (int)
 > Number or interpulse periods to coherently integrate
 
