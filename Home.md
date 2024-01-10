@@ -12,7 +12,7 @@ Find the showcases in a [separate wiki page](showcases).
 
 ## Config Files
 * [[Radar-experiment-parameters]]
-* [[GMF-processing-parameters]]
+* [[Signal-processing-parameters]]
 
 ## Data Products
 
