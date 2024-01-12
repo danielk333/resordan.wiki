@@ -91,7 +91,7 @@ Parameters from [[signal-processing-parameters]]
 - values : [0,1,...,RX_WINDOW_SIZE-1]
 
 
-## Fields
+## Datasets
 
 #### gmf
 > Generalized Matched Filter output values
@@ -101,6 +101,11 @@ Parameters from [[signal-processing-parameters]]
 - dtype : float32
 - unit : MISSING 
 - values: min/mean/max (20K, 34K, 100K)
+
+
+
+
+
 
 
 ## H5 Data Design
