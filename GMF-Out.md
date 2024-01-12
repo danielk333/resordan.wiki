@@ -17,11 +17,12 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 
 #### Integration Index
 > Integration index within this file relative the epoch
-> path : ["integration_index"]
-> shape : (N,) - N == "num_cohints_per_file"
-> dtype : int64
-> values : [0,1,...,N]
 
+- path : ["integration_index"]
+- shape : (N,) - N == "num_cohints_per_file"
+- dtype : int64
+- unit : No unit
+- values : [0,1,...,N]
 
 
 
@@ -29,11 +30,12 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 
 #### gmf
 > Generalized Matched Filter output values
-> Path : ["gmf"]
-> Shape : (integration_index, ranges)
-> Type : float32
-> Unit : MISSING 
-> Example value range : min/mean/max (20K, 34K, 100K)
+
+- path : ["gmf"]
+- shape : (integration_index, ranges)
+- dtype : float32
+- unit : MISSING 
+- values: min/mean/max (20K, 34K, 100K)
 
 
 ## H5 Data Design
