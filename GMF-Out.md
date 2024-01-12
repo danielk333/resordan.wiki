@@ -15,8 +15,23 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 
 ## Sizes
 
-(see [[signal-processing-parameters]])
+Parameters from [[radar-experiment-parameters]] 
+- ipp
+- sample rate
 
+Parameters from [[signal-processing-parameters]]
+- n_ipp
+- ipp_offset
+- num_cohints_per_file
+- min_range_gate
+- max_range_gate
+- range_gate_step
+
+`ipp_samp = np.round(ipp * 1e-6 * sample_rate).astype(np.int64)`
+
+- SAMPLE_SIZE = `(n_ipp + ipp_offset) * ipp_samp`
+- INTEGRATION_SIZE = `num_cohints_per_file`
+- RANGES_SIZE = `len(np.arange(min_range_gate, max_range_gate, range_gate_step))`
 
 ## Dimensions
 
