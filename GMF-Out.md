@@ -13,17 +13,34 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 └── gmf-1618228774000000.h5
 ```
 
+## Sizes
+
+(see [[signal-processing-parameters]])
+
+
 ## Dimensions
+
+#### Sample Numbers
+> Sample numbers
+
+- path : ["sample_numbers"]
+- N1 : `(n_ipp + ipp_offset) * ipp_samp`
+- shape : (N1,)
+- dtype : int64
+- unit : no unit
+- values : [0,1,...,N1]
+
+
 
 #### Integration Index
 > Integration index within this file relative the epoch
 
 - path : ["integration_index"]
-- shape : (N,)
+- N : `num_cohints_per_file` 
+- shape : (N2,)
 - dtype : int64
-- unit : No unit
-- values : [0,1,...,N]
-- N : num_cohints_per_file [[signal-processing-parameters]]
+- unit : no unit
+- values : [0,1,...,N2]
 
 #### Ranges
 > Matched filter ranges.
@@ -33,11 +50,12 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 > Bistatic :  distance (transmitter, object) + (object, receiver)
 
 - path : ["ranges"]
-- shape : (M,)
+- shape : (N3,)
 - dtype : float64
 - unit : meter (m)
 - values : array([1025290.20636 , 1025589.998818, 1025889.791276, ..., 2997025.202626, 2997324.995084, 2997624.787542])
-- M : len(np.arange(min_range_gate, max_range_gate, range_gate_step)) [[signal-processing-parameters]]
+- N3 : `len(np.arange(min_range_gate, max_range_gate, range_gate_step))` [[signal-processing-parameters]]
+
 
 
 ## Fields
