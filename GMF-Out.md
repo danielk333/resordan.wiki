@@ -15,7 +15,7 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 
 ## Sizes
 
-- SAMPLE_SIZE = `(n_ipp + ipp_offset) * np.round(ipp * 1e-6 * sample_rate).astype(np.int64)`
+- SAMPLE_SIZE = `(n_ipp + ipp_offset) * ipp * 1e-6 * sample_rate
 - INTEGRATION_SIZE = `num_cohints_per_file`
 - RANGES_SIZE = `len(np.arange(min_range_gate, max_range_gate, range_gate_step))`
 - RANGE_RATES_SIZE = `function of (tx_start, tx_end, n_ipp, frequency_decimation)`
