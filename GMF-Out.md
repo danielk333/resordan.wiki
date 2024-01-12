@@ -19,12 +19,12 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 > Integration index within this file relative the epoch
 
 - path : ["integration_index"]
-- shape : (N,) - N == "num_cohints_per_file"
+- shape : (N,)
 - dtype : int64
 - unit : No unit
 - values : [0,1,...,N]
 
-
+> N == [num_cohints_per_file](https://github.com/danielk333/resordan/wiki/Signal-processing-parameters#num_cohints_per_file-int)
 
 ## Fields
 
