@@ -18,23 +18,43 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 #### gmf
 > Generalized Matched Filter output values
 
-- path : ["gmf"]
-- shape : (integration_index, ranges)
+- dims : (integration_index, ranges)
 - dtype : float32
-- unit : MISSING 
+- unit : ? 
 - values: min/mean/max (20K, 34K, 100K)
+
 
 #### gmf_zero_frequency
 > "Range dependant noise floor (0-frequency gmf output)"
 
+- dims : (integration_index, ranges)
+- dtype : float32
+- unit : ? 
+- values: ?
+
 #### range_rate_index
 > If range_rate is reduced, contains the best range rate index for each left over axis"
+
+- dims : (integration_index, ranges)
+- dtype : int32
+- unit : ? 
+- values: ?
 
 #### acceleration_index
 > If acceleration is reduced, contains the best acceleration index for each left over axis
 
+- dims : (integration_index, ranges)
+- dtype : int32
+- unit : ? 
+- values: ?
+
 #### tx_power
 > Measured transmitted power
+
+- dims : (integration_index,)
+- dtype : float32
+- unit : W 
+- values: ?
 
 #### range_peak
 > Range at peak GMF
