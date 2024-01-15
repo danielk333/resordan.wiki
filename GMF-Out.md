@@ -13,6 +13,63 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 └── gmf-1618228774000000.h5
 ```
 
+## Datasets
+
+#### gmf
+> Generalized Matched Filter output values
+
+- path : ["gmf"]
+- shape : (integration_index, ranges)
+- dtype : float32
+- unit : MISSING 
+- values: min/mean/max (20K, 34K, 100K)
+
+#### gmf_zero_frequency
+> "Range dependant noise floor (0-frequency gmf output)"
+
+#### range_rate_index
+> If range_rate is reduced, contains the best range rate index for each left over axis"
+
+#### acceleration_index
+> If acceleration is reduced, contains the best acceleration index for each left over axis
+
+#### tx_power
+> Measured transmitted power
+
+#### range_peak
+> Range at peak GMF
+
+#### range_rate_peak
+> Range rate at peak GMF
+
+#### acceleration_peak
+> Acceleration at peak GMF
+
+#### gmf_peak
+> Peak GMF
+
+#### rgs
+> ?
+
+#### fvec
+> ?
+
+#### acceleration_phasors
+> ?
+
+#### rx_stencil
+> ?
+
+#### tx_stencil
+> ?
+
+#### rx_window_indices
+> ?
+
+
+
+
+
 ## Sizes
 
 - SAMPLE_SIZE = `(n_ipp + ipp_offset) * ipp * 1e-6 * sample_rate
@@ -89,19 +146,6 @@ Parameters from [[signal-processing-parameters]]
 - dtype : int64
 - unit : no unit
 - values : [0,1,...,RX_WINDOW_SIZE-1]
-
-
-## Datasets
-
-#### gmf
-> Generalized Matched Filter output values
-
-- path : ["gmf"]
-- shape : (integration_index, ranges)
-- dtype : float32
-- unit : MISSING 
-- values: min/mean/max (20K, 34K, 100K)
-
 
 
 
