@@ -18,6 +18,7 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 #### gmf
 > Generalized Matched Filter output values
 
+- path : ["gmf"]
 - dims : (integration_index, ranges)
 - dtype : float32
 - unit : ? 
@@ -27,6 +28,7 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 #### gmf_zero_frequency
 > "Range dependant noise floor (0-frequency gmf output)"
 
+- path : ["gmf_zero_frequency"]
 - dims : (integration_index, ranges)
 - dtype : float32
 - unit : ? 
@@ -35,6 +37,7 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 #### range_rate_index
 > If range_rate is reduced, contains the best range rate index for each left over axis"
 
+- path : ["range_rate_index"]
 - dims : (integration_index, ranges)
 - dtype : int32
 - unit : ? 
@@ -43,6 +46,7 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 #### acceleration_index
 > If acceleration is reduced, contains the best acceleration index for each left over axis
 
+- path : ["acceleration_index"]
 - dims : (integration_index, ranges)
 - dtype : int32
 - unit : ? 
@@ -51,6 +55,7 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 #### tx_power
 > Measured transmitted power
 
+- path : ["tx_power"]
 - dims : (integration_index,)
 - dtype : float32
 - unit : W 
@@ -59,34 +64,97 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 #### range_peak
 > Range at peak GMF
 
+- path : ["range_peak"]
+- dims : (integration_index,)
+- dtype : float64
+- unit : ?
+- values: ?
+
 #### range_rate_peak
 > Range rate at peak GMF
+
+- path : ["range_rate_peak"]
+- dims : (integration_index,)
+- dtype : float64
+- unit : ?
+- values: ?
 
 #### acceleration_peak
 > Acceleration at peak GMF
 
+- path : ["acceleration_peak"]
+- dims : (integration_index,)
+- dtype : float64
+- unit : ?
+- values: ?
+
+
 #### gmf_peak
 > Peak GMF
+
+- path : ["gmf_peak"]
+- dims : (integration_index,)
+- dtype : float32
+- unit : ?
+- values: ?
+
 
 #### rgs
 > ?
 
+- path : ["vector_params"]["rgs"]
+- dims : (ranges,)
+- dtype : int32
+- unit : ?
+- values: ?
+
 #### fvec
 > ?
+
+- path : ["vector_params"]["fvec"]
+- dims : (ranges,)
+- dtype : float64
+- unit : Hz
+- values: ?
+
 
 #### acceleration_phasors
 > ?
 
+- path : ["vector_params"]["acceleration_phasors"]
+- dims : (accelerations, range_rates,)
+- dtype : complex64
+- unit : rad
+- values: ?
+
+
 #### rx_stencil
 > ?
+
+- path : ["vector_params"]["rx_stencil"]
+- dims : (sample_numbers,)
+- dtype : bool
+- unit : ?
+- values: ?
+
 
 #### tx_stencil
 > ?
 
+- path : ["vector_params"]["tx_stencil"]
+- dims : (sample_numbers,)
+- dtype : bool
+- unit : ?
+- values: ?
+
 #### rx_window_indices
 > ?
 
-
+- path : ["vector_params"]["rx_window_indices"]
+- dims : (rx_window_index,)
+- dtype : int32
+- unit : ?
+- values: ?
 
 
 
@@ -159,7 +227,7 @@ Parameters from [[signal-processing-parameters]]
 - values : [-300, ... , 0.0, ..., 300]
 
 #### RX Window Index
-> RX window index index
+> RX window index
 
 - path : ["rx_window_index"]
 - shape : (RX_WINDOW_SIZE,)
