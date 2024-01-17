@@ -26,7 +26,7 @@ file_idx = task_idx * ipp * n_ipp * num_cohints_per_file + bounds[0]
 
 
 #### gmf_zero_frequency
-> "Range dependant noise floor (0-frequency gmf output)"
+> "Range dependent noise floor (0-frequency gmf output)"
 
 - path : ["gmf_zero_frequency"]
 - dims : (integration_index, ranges)
