@@ -76,8 +76,8 @@ Extracting from the documentation, the following fields of the parameter block a
 | 6   | Dump end seconds     |
 | 7   | Integration time, seconds         |
 | 8   | Output power, W      |
-| 9   | Dump end minutes     |
-| 10  | Dump end seconds     |
+| 9   | Elevation, degrees   |
+| 10  | Azimuth, degrees     |
 | 11  | Dump end time, seconds  since Jan 1st, 1970  |
 | 12  | Dump sequence number  |
 | 21  | Noise injection calibration, K |
