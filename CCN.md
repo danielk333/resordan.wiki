@@ -51,4 +51,12 @@ of the GMF methods will be examined to use efficiently Numba.
 ## Candidate task list in investigation
 
 
-* Investigate potential issue with conversion from Eiscat to Hardtarget DRF. A discrepancy in time alignment has been detected between the output from old and new versions of the hardtarget convert function. The discrepancy has been detected (by Liliana) in one product. Recently processed product appears skewed by about 1300 samples (just over a ms), compared to older version. It is not known why this happens or which version is correct.  
+* Investigate potential issue with conversion from Eiscat to Hardtarget DRF. A discrepancy in time alignment has been detected between the output from old and new versions of the hardtarget convert function. The discrepancy has been detected (by Liliana) in one product. Recently processed product appears skewed by about 1300 samples (just over a ms), compared to older version. It is not known why this happens or which version is correct.
+
+* Assess robustness of GMF estimators.  The GMF stage performs a coherent integration by means of a "filter bank" approach.  All possible values for range rate and radial acceleration are attempted in every range gate, and only the set of values that give the strongest response is saved.  Robustness of the estimator can be assessed by varying the grid of the search by increments smaller than the grid cell, or by varying the grid cell itself.  To keep results manageable, the investigation should be restricted to a small neighbourhood around a few known detections.  Examples:
+
+   ** The coherent integration is typically between 10 and 20 pulses. Shifting the start point of integration by a single pulse means creating results which overlap by 90 or 95 %, and we would expect results for the two cases to be highly correlated.
+
+   ** The range rate estimation is in fact an FFT-type operation, and the grid cell and extent is given by the sampling and duration. The cell centers can be shifted by applying a phase ramp to the signal (along the slow time axis) before performing the FFT. Again, the results (after correcting for the applied shift) should be highly correlated.
+
+   ** In the (F)GMF implementation, radial acceleration is estimated on a grid chosen by us. It will be instructive to vary the parameters of this grid by small increments (grid size and node position) and observe the robustness of the resulting estimate.
